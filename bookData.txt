@@ -1,0 +1,76 @@
+To Kill a Mockingbird,Harper Lee,1041,25.0,Literature,false
+1984,George Orwell,3451,22.0,Literature,true
+The Great Gatsby,F. Scott Fitzgerald,1043,20.0,Literature,true
+The Hobbit,J.R.R. Tolkien,1044,27.0,Fantasy,true
+Harry Potter and the Philosopher's Stone,J.K. Rowlings,1434,35.65,Magic,true
+The Name of the Wind,Patrick Rothfuss,1046,34.0,Fantasy,true
+The Catcher in the Rye,J.D. Salinger,1047,21.0,Literature,true
+A Brief History of Time,Stephen Hawking,1048,28.0,Science,true
+The Selfish Gene,Richard Dawkins,1049,31.0,Biology,false
+The Psychology of Money,Morgan Housel,1050,29.0,Finance,true
+The Lean Startup,Eric Ries,9999,33.0,Business,false
+Sapiens,Yuval Noah Harari,1052,36.0,History,true
+Atomic Habits,James Clear,1053,35.0,Self-Help,true
+The Alchemist,Paulo Coelho,1054,23.0,Fiction,true
+Dune,Frank Herbert,1055,38.0,Science Fiction,true
+The Martian,Andy Weir,1056,32.0,Science Fiction,false
+The Silent Patient,Alex Michaelides,1057,28.0,Thriller,true
+Becoming,Michelle Obama,1058,30.0,Biography,true
+Educated,Tara Westover,1059,31.0,Biography,true
+The Subtle Art of Not Giving a F*ck,Mark Manson,1060,26.0,Self-Help,true
+Clean Code,Robert C. Martin,1021,45.0,Programming,true
+Deep Learning with Python,François Chollet,1022,72.0,AI,true
+Responsive Web Design,Chris Coyier,1023,32.0,Web Design,true
+The Art of Computer Programming,Donald Knuth,1024,90.0,Algorithms,true
+Database Management Systems,Raghu Ramakrishnan,1025,68.0,Data,true
+Full Stack Development,Emily Ng,1026,55.0,Web Development,true
+Software Engineering Principles,Martin Fowler,1027,60.0,Software Engineering,true
+Blockchain Essentials,Satoshi Nakamoto,1028,77.0,Blockchain,true
+Computer Graphics with OpenGL,James Foley,1029,52.0,Graphics,true
+Agile Project Management,Karen Smith,1030,40.0,Project Management,true
+Big Data Analytics,Anil K. Jain,1031,66.0,Data,true
+Natural Language Processing,Nathan Reed,1032,59.0,AI,true
+Networking for Beginners,Samuel Tan,1033,35.0,Networking,true
+Mobile Game Programming,Erik Wong,1034,49.0,Game Dev,true
+Intro to Robotics,Ben Chia,1036,62.0,Robotics,true
+Data Science in Practice,Wei Lin,1037,58.0,Data Science,false
+Cloud Infrastructure Management,Kate Lee,1038,54.0,Cloud,false
+To Kill a Mockingbird,Harper Lee,1041,25.0,Literature,false
+1984,George Orwell,1042,22.0,Literature,true
+The Great Gatsby,F. Scott Fitzgerald,1043,20.0,Literature,true
+The Hobbit,J.R.R. Tolkien,1044,27.0,Fantasy,true
+Harry Potter and the Philosopher's Stone,J.K. Rowlings,1434,35.65,Magic,true
+The Name of the Wind,Patrick Rothfuss,1046,34.0,Fantasy,true
+The Catcher in the Rye,J.D. Salinger,1047,21.0,Literature,true
+A Brief History of Time,Stephen Hawking,1048,28.0,Science,true
+The Selfish Gene,Richard Dawkins,1049,31.0,Biology,false
+The Psychology of Money,Morgan Housel,1050,29.0,Finance,true
+The Lean Startup,Eric Ries,1051,33.0,Business,true
+Sapiens,Yuval Noah Harari,1052,36.0,History,true
+Atomic Habits,James Clear,1053,35.0,Self-Help,true
+The Alchemist,Paulo Coelho,1054,23.0,Fiction,true
+Dune,Frank Herbert,1055,38.0,Science Fiction,true
+The Martian,Andy Weir,1056,32.0,Science Fiction,false
+The Silent Patient,Alex Michaelides,1057,28.0,Thriller,true
+Becoming,Michelle Obama,1058,30.0,Biography,true
+Educated,Tara Westover,1059,31.0,Biography,true
+The Subtle Art of Not Giving a F*ck,Mark Manson,1060,26.0,Self-Help,true
+Clean Code,Robert C. Martin,1021,45.0,Programming,true
+Deep Learning with Python,François Chollet,1022,72.0,AI,true
+Responsive Web Design,Chris Coyier,1023,32.0,Web Design,true
+The Art of Computer Programming,Donald Knuth,1024,90.0,Algorithms,true
+Database Management Systems,Raghu Ramakrishnan,1025,68.0,Data,true
+Full Stack Development,Emily Ng,1026,55.0,Web Development,true
+Software Engineering Principles,Martin Fowler,1027,60.0,Software Engineering,true
+Blockchain Essentials,Satoshi Nakamoto,1028,77.0,Blockchain,true
+Computer Graphics with OpenGL,James Foley,1029,52.0,Graphics,true
+Agile Project Management,Karen Smith,1030,40.0,Project Management,true
+Big Data Analytics,Anil K. Jain,1031,66.0,Data,true
+Natural Language Processing,Nathan Reed,1032,59.0,AI,true
+Networking for Beginners,Samuel Tan,1033,35.0,Networking,true
+Mobile Game Programming,Erik Wong,1034,49.0,Game Dev,true
+Ethics in Technology,Linda Chow,1035,39.0,Ethics,true
+Intro to Robotics,Ben Chia,1036,62.0,Robotics,true
+Data Science in Practice,Wei Lin,1037,58.0,Data Science,false
+Cloud Infrastructure Management,Kate Lee,1038,54.0,Cloud,false
+AAAA,AAAA,1243242343,34.54,EWEW,true
